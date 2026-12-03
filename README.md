@@ -44,6 +44,26 @@ The objective is to build and evaluate regression models for employee salary pre
 
 The project uses synthetic HR data and does not contain real employee records.
 
+## Dataset Availability
+
+The original dataset (`hr_salary_data.csv`) used in this project is currently unavailable. The dataset was described in the project report as synthetically generated HR data.
+
+The source code is included for reference, but the model cannot be executed without the original dataset.
+
+## Reproducibility
+
+To run this project, provide the original CSV dataset with the required columns:
+
+- EmployeeID
+- Name
+- Gender
+- Department
+- EducationLevel
+- YearsExperience
+- JobRole
+- City
+- Salary
+
 ## Project Report
 
 The original project report is included in this repository.
