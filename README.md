@@ -1,5 +1,4 @@
-# HR Salary Prediction Using Machine Learning
-
+# HR Analytics & Employee Salary Prediction Using Machine Learning
 A machine learning project that predicts employee salaries using HR-related attributes and compares Linear Regression with Random Forest Regression.
 
 ## Project Overview
