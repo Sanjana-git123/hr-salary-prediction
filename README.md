@@ -1,97 +1,61 @@
-# hr-salary-prediction
-Employee salary prediction using Linear Regression and Random Forest.
-Project Overview
+# HR Salary Prediction Using Machine Learning
 
-This project uses machine learning to predict employee salaries based on HR-related attributes. A synthetic HR dataset was generated containing employee information such as age, gender, education level, years of experience, department, job role, and city.
+A machine learning project that predicts employee salaries using HR-related attributes and compares Linear Regression with Random Forest Regression.
 
-Two regression algorithms — Linear Regression and Random Forest Regressor — were implemented and evaluated to compare their salary prediction performance.
+## Project Overview
 
-Objectives
+This project uses a synthetically generated HR dataset containing employee attributes such as age, gender, education level, years of experience, department, job role, and city.
 
-Generate a synthetic HR dataset containing demographic and professional attributes.
+The objective is to build and evaluate regression models for employee salary prediction.
 
-Build machine learning models to predict employee salaries.
+## Technologies
 
-Compare Linear Regression and Random Forest Regression.
+- Python
+- Pandas
+- Scikit-learn
+- Machine Learning
+- Regression Analysis
 
-Evaluate model performance using Mean Squared Error (MSE) and R² score.
+## Methodology
 
-Technologies Used
+1. Generated a synthetic HR dataset.
+2. Preprocessed categorical variables using Label Encoding.
+3. Selected employee attributes as model features.
+4. Split the dataset into 80% training and 20% testing data.
+5. Trained Linear Regression and Random Forest Regressor models.
+6. Evaluated performance using Mean Squared Error and R² score.
 
-Python
+## Model Performance
 
-Pandas
+| Model | MSE | R² Score |
+|---|---:|---:|
+| Random Forest Regressor | 801,802.53 | 0.94 |
+| Linear Regression | 8,962,368.41 | 0.93 |
 
-Scikit-learn
+**Best-performing model:** Random Forest Regressor, based on the reported test results.
 
-Machine Learning
+## Key Findings
 
-Regression Analysis
+- Random Forest achieved a lower Mean Squared Error.
+- Both models achieved R² scores above 0.90.
+- Employee attributes were used to model salary patterns.
 
-Project Workflow
+## Dataset
 
-Data Generation: Created a synthetic HR dataset with employee-related features.
+The project uses synthetic HR data and does not contain real employee records.
 
-Data Preprocessing: Encoded categorical variables using Label Encoding.
+## Project Report
 
-Feature Selection: Selected employee attributes as input features and Salary as the target variable.
+The original project report is included in this repository.
 
-Model Training: Split the dataset into 80% training and 20% testing data.
+## Future Improvements
 
-Model Evaluation: Evaluated Linear Regression and Random Forest using MSE and R².
+- Develop a reproducible Python notebook.
+- Explore additional regression algorithms.
+- Perform hyperparameter tuning.
+- Add feature importance visualizations.
+- Build an interactive salary prediction dashboard.
 
-Machine Learning Models
+## Disclaimer
 
-Linear Regression
-
-Random Forest Regressor (n_estimators=100, random_state=42)
-
-Results
-
-Model
-
-Mean Squared Error
-
-R² Score
-
-Random Forest Regressor
-
-801,802.53
-
-0.94
-
-Linear Regression
-
-8,962,368.41
-
-0.93
-
-Random Forest achieved a lower MSE and a slightly higher R² score than Linear Regression on the reported test split.
-
-Key Findings
-
-Random Forest performed better than Linear Regression on the evaluation metrics.
-
-Employee attributes can be used to model salary patterns in the synthetic dataset.
-
-The project demonstrates a basic machine learning workflow for HR analytics.
-
-Dataset
-
-The project uses a synthetically generated HR dataset. It does not contain real employee records.
-
-Future Improvements
-
-Use a larger and more diverse dataset.
-
-Explore additional regression algorithms.
-
-Improve model validation and hyperparameter tuning.
-
-Investigate feature importance and model interpretability.
-
-Develop an interactive dashboard for salary prediction.
-
-Disclaimer
-
-This project is for educational purposes. The dataset is synthetic, and its results should not be interpreted as evidence of real-world salary fairness or used directly for compensation decisions.
+This project is for educational purposes. Results from synthetic data should not be treated as real-world salary benchmarks or evidence of compensation fairness.
